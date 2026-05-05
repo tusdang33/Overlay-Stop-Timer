@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bubble_size">56dp</dimen>
+    <dimen name="expanded_width">300dp</dimen>
+    <dimen name="expanded_height">400dp</dimen>
+    <dimen name="bubble_margin">24dp</dimen>
+</resources>
